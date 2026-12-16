@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mygcpvolclaim
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: gcp-storage
+  resources:
+    requests:
+      storage: 10Gi
